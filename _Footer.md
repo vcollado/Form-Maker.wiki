@@ -1,4 +1,4 @@
 Preview, 
 
-![Preview](http://i.imgur.com/U9CEQ7Z.png)
+![Preview](http://i.imgur.com/kEB1ZoP.png)
 
